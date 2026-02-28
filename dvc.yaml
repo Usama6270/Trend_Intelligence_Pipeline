@@ -1,0 +1,54 @@
+stages:
+  scrape:
+    cmd: python src/scraper.py
+    deps:
+      - src/scraper.py
+    outs:
+      - data/raw/products_raw.json:
+          cache: true
+          desc: "Raw scraped product listings from Hacker News Show HN"
+
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+      - src/preprocess.py
+      - data/raw/products_raw.json
+    outs:
+      - data/processed/products_clean.csv:
+          cache: true
+          desc: "NLP-cleaned product text with tokens"
+
+  generate_features:
+    cmd: python src/representation.py
+    deps:
+      - src/representation.py
+      - data/processed/products_clean.csv
+    outs:
+      - data/features/vocab.json:
+          cache: true
+          desc: "Vocabulary word-to-index mapping"
+      - data/features/bow_matrix.npy:
+          cache: true
+          desc: "Bag-of-Words TF matrix (documents x vocab)"
+      - data/features/ohe_subset.json:
+          cache: true
+          desc: "One-Hot Encoding for first 20 documents"
+      - data/features/unigrams.json:
+          cache: true
+          desc: "Unigram frequency distribution"
+      - data/features/bigrams.json:
+          cache: true
+          desc: "Bigram frequency distribution"
+
+  compute_statistics:
+    cmd: python src/statistics.py
+    deps:
+      - src/statistics.py
+      - data/processed/products_clean.csv
+      - data/features/vocab.json
+      - data/features/unigrams.json
+      - data/features/bigrams.json
+    outs:
+      - reports/trend_summary.txt:
+          cache: false
+          desc: "Linguistic trend analysis report"

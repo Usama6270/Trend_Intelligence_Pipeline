@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+data/raw/*.json
+data/processed/*.csv
+data/features/*.npy
+data/features/*.json
+airflow_home/

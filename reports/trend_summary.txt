@@ -1,0 +1,153 @@
+======================================================================
+  TRENDSCOPE ANALYTICS — NLP TREND INTELLIGENCE REPORT
+======================================================================
+  Total Products Analyzed : 300
+  Vocabulary Size         : 2762
+  Average Description Len : 45.2 words (raw)
+======================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 1 ▸ TOP 30 UNIGRAMS (by frequency)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    1. build                   153 occurrences  P=0.013266  ██████████████████████████████
+    2. ai                      116 occurrences  P=0.010078  ██████████████████████
+    3. agent                    98 occurrences  P=0.008528  ███████████████████
+    4. code                     82 occurrences  P=0.007150  ████████████████
+    5. tool                     63 occurrences  P=0.005513  ████████████
+    6. claude                   58 occurrences  P=0.005082  ███████████
+    7. run                      54 occurrences  P=0.004738  ██████████
+    8. open                     51 occurrences  P=0.004479  ██████████
+    9. real                     47 occurrences  P=0.004135  █████████
+   10. work                     44 occurrences  P=0.003876  ████████
+   11. source                   43 occurrences  P=0.003790  ████████
+   12. time                     43 occurrences  P=0.003790  ████████
+   13. hn                       41 occurrences  P=0.003618  ████████
+   14. api                      40 occurrences  P=0.003532  ███████
+   15. use                      38 occurrences  P=0.003359  ███████
+   16. want                     36 occurrences  P=0.003187  ███████
+   17. model                    35 occurrences  P=0.003101  ██████
+   18. file                     34 occurrences  P=0.003015  ██████
+   19. cli                      33 occurrences  P=0.002929  ██████
+   20. app                      31 occurrences  P=0.002756  ██████
+   21. serv                     31 occurrences  P=0.002756  ██████
+   22. local                    29 occurrences  P=0.002584  █████
+   23. every                    29 occurrences  P=0.002584  █████
+   24. llm                      28 occurrences  P=0.002498  █████
+   25. project                  28 occurrences  P=0.002498  █████
+   26. text                     28 occurrences  P=0.002498  █████
+   27. brows                    27 occurrences  P=0.002412  █████
+   28. mcp                      27 occurrences  P=0.002412  █████
+   29. task                     27 occurrences  P=0.002412  █████
+   30. test                     26 occurrences  P=0.002326  █████
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 2 ▸ TOP 20 BIGRAMS (by frequency)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    1. claude code                            33 occurrences
+    2. open source                            33 occurrences
+    3. ai agent                               29 occurrences
+    4. real time                              20 occurrences
+    5. hi hn                                  16 occurrences
+    6. hey hn                                 16 occurrences
+    7. cli tool                               13 occurrences
+    8. hn build                               12 occurrences
+    9. self host                              11 occurrences
+   10. cod agent                              11 occurrences
+   11. mcp serv                                8 occurrences
+   12. tool call                               6 occurrences
+   13. ai cod                                  6 occurrences
+   14. want someth                             5 occurrences
+   15. context window                          5 occurrences
+   16. api build                               5 occurrences
+   17. love feedback                           5 occurrences
+   18. vector database                         5 occurrences
+   19. mcp tool                                5 occurrences
+   20. run local                               5 occurrences
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 3 ▸ MOST COMMON TAGS / CATEGORIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  general                     151  ████████████████████████████████████████
+  ai                           46  ████████████████████████████████████████
+  tool                         17  █████████████████
+  api                          16  ████████████████
+  cloud                        16  ████████████████
+  open-source                  15  ███████████████
+  cli                          15  ███████████████
+  platform                     14  ██████████████
+  app                          12  ████████████
+  developer                    12  ████████████
+  automation                   12  ████████████
+  saas                         11  ███████████
+  web                          10  ██████████
+  python                        9  █████████
+  monitoring                    8  ████████
+  database                      7  ███████
+  ml                            7  ███████
+  rust                          7  ███████
+  security                      6  ██████
+  devops                        6  ██████
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 4 ▸ UNIGRAM PROBABILITIES (Top 20 with Laplace Smoothing)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Formula: P(w) = (count(w) + 1) / (total_tokens + vocab_size)
+
+  P(build               ) = 0.01326557  (count=153)
+  P(ai                  ) = 0.01007839  (count=116)
+  P(agent               ) = 0.00852787  (count=98)
+  P(code                ) = 0.00714963  (count=82)
+  P(tool                ) = 0.00551296  (count=63)
+  P(claude              ) = 0.00508226  (count=58)
+  P(run                 ) = 0.00473770  (count=54)
+  P(open                ) = 0.00447928  (count=51)
+  P(real                ) = 0.00413472  (count=47)
+  P(work                ) = 0.00387630  (count=44)
+  P(source              ) = 0.00379016  (count=43)
+  P(time                ) = 0.00379016  (count=43)
+  P(hn                  ) = 0.00361788  (count=41)
+  P(api                 ) = 0.00353174  (count=40)
+  P(use                 ) = 0.00335946  (count=38)
+  P(want                ) = 0.00318718  (count=36)
+  P(model               ) = 0.00310104  (count=35)
+  P(file                ) = 0.00301490  (count=34)
+  P(cli                 ) = 0.00292876  (count=33)
+  P(app                 ) = 0.00275648  (count=31)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 5 ▸ PERPLEXITY ON 5 HELD-OUT DESCRIPTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Perplexity = exp(-1/N * Σ log P(wᵢ)) — lower is better
+  (Unigram LM with Laplace smoothing)
+
+  Product : VectorDB Lite v3
+  Tokens  : [vectordb lite v3 lightweight vector database ai applicate] (8 tokens)
+  PP      : 1064.8163
+
+  Product : RepoInsight v3
+  Tokens  : [repoinsight v3 github repository analytic code health scor] (8 tokens)
+  PP      : 991.9150
+
+  Product : MLPipeline v3
+  Tokens  : [mlpipeline v3 end end machine learn pipeline orchestrate] (8 tokens)
+  PP      : 830.9595
+
+  Product : OpenMonitor v3
+  Tokens  : [openmonitor v3 open source uptime performance monitor] (7 tokens)
+  PP      : 955.0549
+
+  Product : APIForge v3
+  Tokens  : [apiforge v3 visual api build automatic sdk generate] (8 tokens)
+  PP      : 721.1813
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 6 ▸ NEAR-DUPLICATE DETECTION (Minimum Edit Distance ≤ 3)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Algorithm: Levenshtein Distance (Wagner-Fischer DP)
+  Pairs checked: up to 150 product names
+
+  No near-duplicates found with threshold = 3.
+
+======================================================================
+  END OF REPORT — TrendScope Analytics NLP Pipeline v1.0
+======================================================================

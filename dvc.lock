@@ -1,0 +1,90 @@
+schema: '2.0'
+stages:
+  scrape:
+    cmd: python src/scraper.py
+    deps:
+    - path: src/scraper.py
+      hash: md5
+      md5: 20a0daa9ca0909ccc661d2288d5dd1e7
+      size: 9611
+    outs:
+    - path: data/raw/products_raw.json
+      hash: md5
+      md5: 50f79b41ca73fab4892bfa55113ab748
+      size: 186661
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+    - path: data/raw/products_raw.json
+      hash: md5
+      md5: 50f79b41ca73fab4892bfa55113ab748
+      size: 186661
+    - path: src/preprocess.py
+      hash: md5
+      md5: 4fce75e2ec41319be7d9a4088a5659f3
+      size: 9233
+    outs:
+    - path: data/processed/products_clean.csv
+      hash: md5
+      md5: 9043bdb77316f69fb06b3bd2dd8068d9
+      size: 371625
+  generate_features:
+    cmd: python src/representation.py
+    deps:
+    - path: data/processed/products_clean.csv
+      hash: md5
+      md5: 9043bdb77316f69fb06b3bd2dd8068d9
+      size: 371625
+    - path: src/representation.py
+      hash: md5
+      md5: b541239a793937727113607143bfc8a8
+      size: 7877
+    outs:
+    - path: data/features/bigrams.json
+      hash: md5
+      md5: 4693d4686ea0b188ac2c5e1dcddf3446
+      size: 168446
+    - path: data/features/bow_matrix.npy
+      hash: md5
+      md5: 10012cf8eb6c4245ae050a51fdd6455a
+      size: 3314528
+    - path: data/features/ohe_subset.json
+      hash: md5
+      md5: 7e3115caab3756cf45984f0d1fe9ab70
+      size: 165851
+    - path: data/features/unigrams.json
+      hash: md5
+      md5: d322103ae26f14561cafd6adec03be84
+      size: 44643
+    - path: data/features/vocab.json
+      hash: md5
+      md5: 1a8121faf7e26c9964cde9923d6fd2bb
+      size: 51656
+  compute_statistics:
+    cmd: python src/statistics.py
+    deps:
+    - path: data/features/bigrams.json
+      hash: md5
+      md5: 4693d4686ea0b188ac2c5e1dcddf3446
+      size: 168446
+    - path: data/features/unigrams.json
+      hash: md5
+      md5: d322103ae26f14561cafd6adec03be84
+      size: 44643
+    - path: data/features/vocab.json
+      hash: md5
+      md5: 1a8121faf7e26c9964cde9923d6fd2bb
+      size: 51656
+    - path: data/processed/products_clean.csv
+      hash: md5
+      md5: 9043bdb77316f69fb06b3bd2dd8068d9
+      size: 371625
+    - path: src/statistics.py
+      hash: md5
+      md5: 25dc8a3f4be3f00836b7e76fb8496f4a
+      size: 10129
+    outs:
+    - path: reports/trend_summary.txt
+      hash: md5
+      md5: 58277e1fcbcfc7daa7e94ae30e18474c
+      size: 10994
