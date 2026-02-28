@@ -5,20 +5,20 @@ stages:
     deps:
     - path: src/scraper.py
       hash: md5
-      md5: 20a0daa9ca0909ccc661d2288d5dd1e7
+      md5: a8fc2a9c1b84f8efadbbd4a9b7edcfa0
       size: 9611
     outs:
     - path: data/raw/products_raw.json
       hash: md5
-      md5: 50f79b41ca73fab4892bfa55113ab748
-      size: 186661
+      md5: 5b5346b36c83805d6fd5fd22c77e8405
+      size: 273623
   preprocess:
     cmd: python src/preprocess.py
     deps:
     - path: data/raw/products_raw.json
       hash: md5
-      md5: 50f79b41ca73fab4892bfa55113ab748
-      size: 186661
+      md5: 5b5346b36c83805d6fd5fd22c77e8405
+      size: 273623
     - path: src/preprocess.py
       hash: md5
       md5: 4fce75e2ec41319be7d9a4088a5659f3

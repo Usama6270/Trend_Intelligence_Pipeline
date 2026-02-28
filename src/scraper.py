@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
 # ─── Constants ────────────────────────────────────────────────────────────────
 BASE_URL   = "https://hacker-news.firebaseio.com/v0"
 OUTPUT_PATH = "data/raw/products_raw.json"
-TARGET     = 300          # minimum listings required
+TARGET     = 500          # minimum listings required
 RATE_LIMIT = 0.3          # seconds between requests
 MAX_RETRIES = 3
 RETRY_DELAY = 2           # seconds
